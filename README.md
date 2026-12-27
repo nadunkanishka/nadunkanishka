@@ -42,13 +42,13 @@ Currently learning **full-stack development, UI/UX design and cloud integrations
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/type/connect-dark.svg"><img src="assets/type/connect-light.svg" alt="Connect" width="160"></picture><br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img src="assets/divider-light.svg" alt="" width="100%"></picture></p>
 
 <p align="center">
-  <a href="https://nadunkanishka.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-portfolio-dark.svg"><img src="assets/icon-portfolio-light.svg" height="45" alt="Portfolio"></picture></a>
+  <a href="https://nadunkanishka.vercel.app/"><img src="assets/icon-portfolio.svg" height="45" alt="Portfolio"></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/nadun-kanishka/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-linkedin-dark.svg"><img src="assets/icon-linkedin-light.svg" height="45" alt="LinkedIn"></picture></a>
+  <a href="https://www.linkedin.com/in/nadun-kanishka/"><img src="https://skillicons.dev/icons?i=linkedin" height="45" alt="LinkedIn"></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://www.behance.net/nadunkanishka"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-behance-dark.svg"><img src="assets/icon-behance-light.svg" height="45" alt="Behance"></picture></a>
+  <a href="https://www.behance.net/nadunkanishka"><img src="assets/icon-behance.svg" height="45" alt="Behance"></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="mailto:nadunkanishka222@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-email-dark.svg"><img src="assets/icon-email-light.svg" height="45" alt="Email"></picture></a>
+  <a href="mailto:nadunkanishka222@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="45" alt="Email"></a>
 </p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/type/tech-stack-dark.svg"><img src="assets/type/tech-stack-light.svg" alt="Tech Stack" width="188"></picture><br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img src="assets/divider-light.svg" alt="" width="100%"></picture></p>
