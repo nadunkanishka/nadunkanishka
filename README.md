@@ -60,13 +60,19 @@ Currently learning **full-stack development, UI/UX design and cloud integrations
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/type/github-stats-dark.svg"><img src="assets/type/github-stats-light.svg" alt="GitHub Stats" width="213"></picture><br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img src="assets/divider-light.svg" alt="" width="100%"></picture></p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=nadunkanishka&background=1F242C&hide_border=true&border_radius=11.3&card_width=846&ring=3B82F6&fire=58A6FF&currStreakNum=E6EDF3&currStreakLabel=58A6FF&sideNums=E6EDF3&sideLabels=E6EDF3&dates=8B949E&stroke=3D444D" alt="GitHub contribution streak" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nadunkanishka/nadunkanishka/output/stats-dark.png">
+    <img src="https://raw.githubusercontent.com/nadunkanishka/nadunkanishka/output/stats-light.png" alt="GitHub contributions, current streak and longest streak" width="100%">
+  </picture>
 </p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/type/activity-graph-dark.svg"><img src="assets/type/activity-graph-light.svg" alt="Activity Graph" width="234"></picture><br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img src="assets/divider-light.svg" alt="" width="100%"></picture></p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nadunkanishka&bg_color=1F242C&color=E6EDF3&line=3B82F6&point=58A6FF&area=true&hide_border=true&radius=16&custom_title=My+Last+30+Days" alt="Graph of recent GitHub activity" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nadunkanishka/nadunkanishka/output/activity-dark.png">
+    <img src="https://raw.githubusercontent.com/nadunkanishka/nadunkanishka/output/activity-light.png" alt="Graph of GitHub activity over the last 30 days" width="100%">
+  </picture>
 </p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/type/commit-activity-dark.svg"><img src="assets/type/commit-activity-light.svg" alt="Commit Activity" width="259"></picture><br><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img src="assets/divider-light.svg" alt="" width="100%"></picture></p>
