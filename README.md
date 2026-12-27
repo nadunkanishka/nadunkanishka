@@ -24,10 +24,7 @@ Building useful apps with clean code and thoughtful design, from Colombo, Sri La
 
 <h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/type/about-me-dark.svg"><img src="assets/type/about-me-light.svg" alt="About Me" width="173"></picture></h2>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/lego-dark.png">
-  <img align="right" src="assets/lego-light.png" width="33%" alt="Dotted artwork of a LEGO minifigure with curly hair, earphones and a black hoodie">
-</picture>
+<img align="right" src="assets/dino.jpg" width="33%" alt="Black pixel-style 3D dinosaur on a light grey background">
 
 I'm **Nadun Kanishka**, a software engineering student who cares as much about how an app feels as how it works.
 
