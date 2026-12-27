@@ -1,14 +1,85 @@
-<img src="assets/banner.svg" alt="Nadun Kanishka. Software engineering student and aspiring UX engineer in Colombo, Sri Lanka." width="100%">
+<!--
+  To change the banner, replace "selfie" in both file names below with one of:
+  flowers, crazy, thumbs-up, thinking, bus
+  Then update the alt text to match.
+-->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banners/selfie-dark.png">
+    <img src="assets/banners/selfie-light.png" alt="Dotted artwork of Spider-Man taking a selfie and making a peace sign, in front of a retro window titled SPIDEY.EXE" width="100%">
+  </picture>
+</p>
 
-<img src="assets/bands.svg" alt="Software engineering, UX engineering, full-stack, cloud." width="100%">
+<h1 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/type/name-dark.svg"><img src="assets/type/name-light.svg" alt="Nadun Kanishka" width="477"></picture></h1>
 
-<img src="assets/about.svg" alt="I build intuitive web applications and solve real-world problems with clean code and thoughtful design. Currently learning full-stack development, UI and UX design, and cloud integrations." width="100%">
-
-<img src="assets/stack.svg" alt="Stack. Frontend: HTML, CSS, JavaScript, TypeScript, React, React Native, Vite, WordPress. Backend: Node.js, Express, C# and .NET, REST APIs, JWT. Databases: SQL (MySQL), MongoDB. Real-time: Socket.IO. Tools: Git, GitHub, Docker, Vercel, Figma." width="100%">
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/type/role-dark.svg"><img src="assets/type/role-light.svg" alt="Software Engineering Student and Aspiring UX Engineer" width="545"></picture></h3>
 
 <p align="center">
-  <a href="https://nadunkanishka.vercel.app/"><img src="assets/tile-portfolio.svg" alt="Portfolio, view my work" width="24%"></a>
-  <a href="https://www.linkedin.com/in/nadun-kanishka/"><img src="assets/tile-linkedin.svg" alt="LinkedIn, in/nadun-kanishka" width="24%"></a>
-  <a href="https://www.behance.net/nadunkanishka"><img src="assets/tile-behance.svg" alt="Behance, @nadunkanishka" width="24%"></a>
-  <a href="mailto:nadunkanishka222@gmail.com"><img src="assets/tile-email.svg" alt="Email, nadunkanishka222@gmail.com" width="24%"></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=22&pause=1200&color=3B82F6&center=true&vCenter=true&width=700&height=60&lines=Tracking+buses+in+real+time;Hauling+giant+ducks+at+night;Moving+it+2px+to+the+left;It+works.+Now+make+it+nice" alt="Tracking buses in real time. Hauling giant ducks at night. Moving it 2px to the left. It works. Now make it nice.">
+</p>
+
+<p align="center">
+Building useful apps with clean code and thoughtful design, from Colombo, Sri Lanka.
+</p>
+
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/type/about-me-dark.svg"><img src="assets/type/about-me-light.svg" alt="About Me" width="173"></picture></h2>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/lego-dark.png">
+  <img align="right" src="assets/lego-light.png" width="33%" alt="Dotted artwork of a LEGO minifigure with curly hair, earphones and a black hoodie">
+</picture>
+
+I'm **Nadun Kanishka**, a software engineering student who cares as much about how an app feels as how it works.
+
+My final-year project, **[Smart Bus Tracking](https://github.com/nadunkanishka/Smart-bus-tracking-system)**, puts Sri Lanka's public buses on a live map and predicts when they reach your stop. The driver's phone is the tracker. [Try the passenger app](https://smartbuspassenger.vercel.app/).
+
+After dark I'm building **[Night Haul](https://github.com/nadunkanishka/NightHaul)**, a co-op horror game about one truck, one bad road and a forest that wants its things back. It is in early development, and yes, a giant duck is on the planned cargo list.
+
+Currently learning **full-stack development, UI/UX design and cloud integrations**.
+
+<br clear="right">
+
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/type/connect-dark.svg"><img src="assets/type/connect-light.svg" alt="Connect" width="160"></picture></h2>
+
+<p align="center">
+  <a href="https://nadunkanishka.vercel.app/"><img src="assets/icon-portfolio.svg" height="45" alt="Portfolio"></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/nadun-kanishka/"><img src="https://skillicons.dev/icons?i=linkedin" height="45" alt="LinkedIn"></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.behance.net/nadunkanishka"><img src="assets/icon-behance.svg" height="45" alt="Behance"></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:nadunkanishka222@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="45" alt="Email"></a>
+</p>
+
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/type/tech-stack-dark.svg"><img src="assets/type/tech-stack-light.svg" alt="Tech Stack" width="188"></picture></h2>
+
+<p align="center">
+  <img src="assets/tech-stack.svg" alt="HTML, CSS, JavaScript, TypeScript, Python, C#, React and React Native, Next.js, Tailwind CSS, Vite, Three.js, GSAP, Expo, Leaflet, Node.js, Express, Socket.IO, Redis, MongoDB, MySQL, WordPress, .NET, Unity, Git, GitHub, Docker, Vercel, Figma" width="100%">
+</p>
+
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/type/github-stats-dark.svg"><img src="assets/type/github-stats-light.svg" alt="GitHub Stats" width="213"></picture></h2>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=nadunkanishka&background=1F242C&hide_border=true&border_radius=11.3&card_width=846&ring=3B82F6&fire=58A6FF&currStreakNum=E6EDF3&currStreakLabel=58A6FF&sideNums=E6EDF3&sideLabels=E6EDF3&dates=8B949E&stroke=3D444D" alt="GitHub contribution streak" width="100%">
+</p>
+
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/type/activity-graph-dark.svg"><img src="assets/type/activity-graph-light.svg" alt="Activity Graph" width="234"></picture></h2>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nadunkanishka&bg_color=1F242C&color=E6EDF3&line=3B82F6&point=58A6FF&area=true&hide_border=true&radius=16&custom_title=My+Last+30+Days" alt="Graph of recent GitHub activity" width="100%">
+</p>
+
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/type/commit-activity-dark.svg"><img src="assets/type/commit-activity-light.svg" alt="Commit Activity" width="259"></picture></h2>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nadunkanishka/nadunkanishka/output/pacman-contribution-graph-dark.svg">
+    <img src="https://raw.githubusercontent.com/nadunkanishka/nadunkanishka/output/pacman-contribution-graph.svg" alt="Pac-Man eating the GitHub contribution graph" width="100%">
+  </picture>
+</p>
+
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/type/philosophy-dark.svg"><img src="assets/type/philosophy-light.svg" alt="Philosophy" width="191"></picture></h2>
+
+<p align="center">
+  <img src="assets/quote.svg" alt="Design is how it works. Steve Jobs" width="100%">
 </p>
